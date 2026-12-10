@@ -66,13 +66,13 @@
 
 Cloudbrowser offers a persistent Chrome cloud browser tailored for AI agents, enabling isolated sessions with saved login state, the ability to fork, pause, and resume browsers. Agents can connect via the Chrome DevTools Protocol, view live sessions, and manage browsers through a console or REST API. The platform supports billing, security tokens, and provides an OpenAPI specification for integration.
 
-**Areas:** AI · Browser · Cloud · Chrome · Automation
+**Areas:** Artificial Intelligence · Browser · Cloud · Chrome · Automation
 
 ## Cloudbrowser on APIs.io
 
 Everything profiled for Cloudbrowser is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cloudbrowser-tv/](https://apis.io/providers/cloudbrowser-tv/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (9)
 
 - [Cloudbrowser B API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-b-api/) — The B API from Cloudbrowser — 3 operation(s) for b.
 - [Cloudbrowser Billing API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-billing-api/) — The Billing API from Cloudbrowser — 6 operation(s) for billing.
@@ -80,6 +80,9 @@ Everything profiled for Cloudbrowser is published on APIs.io rather than in this
 - [Cloudbrowser Library API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-library-api/) — The Library API from Cloudbrowser — 4 operation(s) for library.
 - [Cloudbrowser Operations API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-operations-api/) — The Operations API from Cloudbrowser — 1 operation(s) for operations.
 - [Cloudbrowser Usage API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-usage-api/) — The Usage API from Cloudbrowser — 1 operation(s) for usage.
+- [Cloudbrowser Me API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-me-api/) — The Me API from Cloudbrowser, for me.
+- [Cloudbrowser Playground API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-playground-api/) — The Playground API from Cloudbrowser, for playground.
+- [Cloudbrowser Playground Share API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-playground-share-api/) — The Playground Share API from Cloudbrowser, for playground share.
 
 ### Published properties
 
@@ -89,18 +92,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cloudbrowser Tv Agentic Access](https://apis.io/agentic-access/cloudbrowser-tv/cloudbrowser-tv-agentic-access/)
+- [Cloudbrowser Agentic Access](https://apis.io/agentic-access/cloudbrowser-tv/cloudbrowser-tv-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Browser](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-browser/)
 - [BrowserLibraryEntry](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-browser-library-entry/)
+- [ExchangeViewerTicket](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-exchange-viewer-ticket/)
 - [LiveViewGrant](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-live-view-grant/)
+- [Operation](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-operation/)
 - [UpdateLiveViewGrant](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-update-live-view-grant/)
 - [Usage](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-usage/)
 - [ViewerSession](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-viewer-session/)
+- [ViewerSessionReceipt](https://apis.io/schemas/cloudbrowser-tv/cloudbrowser-tv-viewer-session-receipt/)
 
 #### JSON-LD (1)
 
@@ -118,20 +124,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cloudbrowser Tv Authentication](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-authentication/)
-- [Cloudbrowser Tv Domain Security](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-domain-security/)
+- [Cloudbrowser Authentication](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-authentication/)
+- [Cloudbrowser Domain Security](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Cloudbrowser Tv Scopes](https://apis.io/scopes/cloudbrowser-tv/cloudbrowser-tv-scopes/)
+- [Cloudbrowser Scopes](https://apis.io/scopes/cloudbrowser-tv/cloudbrowser-tv-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cloudbrowser Tv Plans Pricing](https://apis.io/plans/cloudbrowser-tv/cloudbrowser-tv-plans-pricing/)
+- [Cloudbrowser Plans Pricing](https://apis.io/plans/cloudbrowser-tv/cloudbrowser-tv-plans-pricing/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cloudbrowser Finops](https://apis.io/finops/cloudbrowser-tv/cloudbrowser-tv-finops/)
 
 ## Where to find this API
 
@@ -142,33 +154,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://cloudbrowser.tv/docs/quickstart)
 - [API reference](https://cloudbrowser.tv/docs/api)
 - [Pricing](https://cloudbrowser.tv/pricing)
+- [Changelog](https://cloudbrowser.tv/changelog)
 - [Blog](https://cloudbrowser.tv/blog)
+- [Terms of service](https://cloudbrowser.tv/legal/terms)
+- [Privacy policy](https://cloudbrowser.tv/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 50.1** — developing · rubric 0.26.0 · scored 2026-11-02
+**Kin Score 46.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 54.3 |
-| Contract governance | 79.1 |
+| Discoverability | 73.2 |
+| Contract quality | 67.1 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 56.4 |
-| Access clarity | 38.9 |
+| Access clarity | 40.4 |
 
-**Agent readiness 41.4** — agent-ready (gated down from agent-native)
+**Agent readiness 37.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | unknown |
@@ -183,8 +198,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cloudbrowser-tv/](https://apis.io/providers/cloudbrowser-tv/).
 
