@@ -1,4 +1,4 @@
-# Cloudbrowser
+# Cloud Browser
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cloudbrowser offers a persistent Chrome cloud browser tailored for AI agents, enabling isolated sessions with saved login state, the ability to fork, pause, and resume browsers. Agents can connect via the Chrome DevTools Protocol, view live sessions, and manage browsers through a console or REST API. The platform supports billing, security tokens, and provides an OpenAPI specification for integration.
+Cloudbrowser provides a persistent, cloud‑hosted Chrome (and compatible Chromium) browser designed specifically for AI agents. Each agent receives an isolated browser session with its own profile, allowing saved login state, forking, pausing, and resuming across tasks. Users can interact via the Chrome DevTools Protocol, a web console, or a REST API to launch, control, and monitor browsers. The service includes billing, security token management, and offers a full OpenAPI specification for seamless integration into automation pipelines.
 
 **Areas:** Artificial Intelligence · Browser · Cloud · Chrome · Automation
 
-## Cloudbrowser on APIs.io
+## Cloud Browser on APIs.io
 
-Everything profiled for Cloudbrowser is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cloudbrowser-tv/](https://apis.io/providers/cloudbrowser-tv/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Cloud Browser is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cloudbrowser-tv/](https://apis.io/providers/cloudbrowser-tv/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (6)
 
 - [Cloudbrowser B API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-b-api/) — The B API from Cloudbrowser — 3 operation(s) for b.
 - [Cloudbrowser Billing API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-billing-api/) — The Billing API from Cloudbrowser — 6 operation(s) for billing.
@@ -80,9 +80,6 @@ Everything profiled for Cloudbrowser is published on APIs.io rather than in this
 - [Cloudbrowser Library API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-library-api/) — The Library API from Cloudbrowser — 4 operation(s) for library.
 - [Cloudbrowser Operations API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-operations-api/) — The Operations API from Cloudbrowser — 1 operation(s) for operations.
 - [Cloudbrowser Usage API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-usage-api/) — The Usage API from Cloudbrowser — 1 operation(s) for usage.
-- [Cloudbrowser Me API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-me-api/) — The Me API from Cloudbrowser, for me.
-- [Cloudbrowser Playground API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-playground-api/) — The Playground API from Cloudbrowser, for playground.
-- [Cloudbrowser Playground Share API](https://apis.io/apis/cloudbrowser-tv/cloudbrowser-tv-playground-share-api/) — The Playground Share API from Cloudbrowser, for playground share.
 
 ### Published properties
 
@@ -92,7 +89,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cloudbrowser Agentic Access](https://apis.io/agentic-access/cloudbrowser-tv/cloudbrowser-tv-agentic-access/)
+- [Cloud Browser Agentic Access](https://apis.io/agentic-access/cloudbrowser-tv/cloudbrowser-tv-agentic-access/)
 
 #### JSON Schema (9)
 
@@ -118,32 +115,32 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [Cloudbrowser API Rules](https://apis.io/rules/cloudbrowser-tv/cloudbrowser-tv-rules/)
+- [Cloud Browser API Rules](https://apis.io/rules/cloudbrowser-tv/cloudbrowser-tv-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cloudbrowser Authentication](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-authentication/)
-- [Cloudbrowser Domain Security](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-domain-security/)
+- [Cloud Browser Authentication](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-authentication/)
+- [Cloud Browser Domain Security](https://apis.io/security/cloudbrowser-tv/cloudbrowser-tv-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Cloudbrowser Scopes](https://apis.io/scopes/cloudbrowser-tv/cloudbrowser-tv-scopes/)
+- [Cloud Browser Scopes](https://apis.io/scopes/cloudbrowser-tv/cloudbrowser-tv-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cloudbrowser Plans Pricing](https://apis.io/plans/cloudbrowser-tv/cloudbrowser-tv-plans-pricing/)
+- [Cloud Browser Plans Pricing](https://apis.io/plans/cloudbrowser-tv/cloudbrowser-tv-plans-pricing/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cloudbrowser Finops](https://apis.io/finops/cloudbrowser-tv/cloudbrowser-tv-finops/)
+- [Cloud Browser Finops](https://apis.io/finops/cloudbrowser-tv/cloudbrowser-tv-finops/)
 
 ## Where to find this API
 
@@ -211,7 +208,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cloudbrowser: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cloud Browser: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
